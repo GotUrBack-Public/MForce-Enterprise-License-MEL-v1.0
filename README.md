@@ -1,2 +1,1 @@
-# MForce-Enterprise-License-MEL-v1.0
-MEL v1.0 Commercial Closed Source License
+MEL v1.0 is a German License and goes under the German Law !!!
