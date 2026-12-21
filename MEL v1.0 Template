@@ -1,1 +1,208 @@
+MForce Enterprise License (MEL) v1.0
+====================================
 
+Lizenzbedingungen für die Software „MForce Enterprise“
+
+Copyright (c) 2026 [NAME] [LASTNAME] or [COMPANY]. Alle Rechte vorbehalten.
+
+Lizenzgeber: Damian Proksch, Deutschland (im Folgenden „Lizenzgeber“).
+Die Kontaktdaten des Lizenzgebers ergeben sich aus dem jeweiligen Angebot oder
+Lizenzvertrag.
+
+
+§ 1 Geltungsbereich
+
+(1) Diese Lizenz regelt die Nutzung der Software „[NAME]“
+einschließlich Quellcode, Objektcode, Skripten, Konfigurationsdateien,
+Datenstrukturen, Updates, Upgrades und aller zugehörigen Bestandteile
+(zusammen die „Software“).
+
+(2) Die Software ist proprietär und nicht quelloffen (Closed Source). Sie ist
+kein Open-Source-Projekt. Frühere oder parallel veröffentlichte Open-Source-
+Fassungen, insbesondere „MForce Enhanced Framework“, unterliegen ihren eigenen
+Lizenzen. Diese Lizenz gilt ausschließlich für MForce Enterprise.
+
+(3) Diese Lizenz richtet sich an Unternehmer im Sinne von § 14 BGB, juristische
+Personen des öffentlichen Rechts und öffentlich-rechtliche Sondervermögen
+(„Lizenznehmer“). Abweichende Bedingungen des Lizenznehmers gelten nicht, auch
+wenn der Lizenzgeber ihnen nicht ausdrücklich widerspricht.
+
+
+§ 2 Eigentum und Rechte
+
+(1) Alle Rechte an der Software, insbesondere Urheberrechte, Nutzungsrechte und
+sonstige Schutzrechte, verbleiben beim Lizenzgeber. Mit dieser Lizenz werden
+keine Rechte übertragen, sondern ausschließlich die in § 3 ausdrücklich
+genannten Nutzungsrechte eingeräumt.
+
+(2) Die Software einschließlich ihres Quellcodes, ihrer Struktur, ihrer
+Organisation und ihrer Algorithmen ist ein Geschäftsgeheimnis des Lizenzgebers
+im Sinne des Gesetzes zum Schutz von Geschäftsgeheimnissen (GeschGehG).
+
+
+§ 3 Nutzungsrecht
+
+(1) Der Lizenzgeber räumt dem Lizenznehmer gegen Zahlung der vereinbarten
+Vergütung ein einfaches, nicht ausschließliches, nicht übertragbares und nicht
+unterlizenzierbares Recht ein, die Software für die Dauer des Lizenzvertrags und
+im vereinbarten Umfang (z. B. Anzahl der Nutzer, Geräte oder Installationen)
+für eigene interne Geschäftszwecke zu nutzen.
+
+(2) Der kommerzielle Vertrieb, Verkauf und die Lizenzierung der Software sind
+ausschließlich dem Lizenzgeber vorbehalten.
+
+(3) Der Lizenznehmer darf die Software nur durch eigene Mitarbeiter nutzen
+lassen. Er stellt sicher, dass diese die Bestimmungen dieser Lizenz einhalten,
+und haftet für deren Verstöße wie für eigene.
+
+
+§ 4 Verbote
+
+Soweit nicht § 5 oder zwingendes Recht etwas anderes erlaubt, ist es dem
+Lizenznehmer untersagt,
+
+  1. die Software oder Teile davon an Dritte weiterzugeben, zu verkaufen, zu
+     vermieten, zu verleihen, zu verschenken, unterzulizenzieren oder ihnen auf
+     andere Weise zugänglich zu machen, auch nicht als Dienstleistung, als
+     Software-as-a-Service oder über ein Netzwerk;
+  2. die Software zu verändern, zu bearbeiten, zu übersetzen, anzupassen oder
+     abgeleitete Werke daraus zu erstellen;
+  3. Quellcode, Code-Bestandteile, Funktionen, Module, Algorithmen oder Daten
+     der Software ganz oder teilweise zu entnehmen, zu kopieren, zu übernehmen
+     oder in andere Software, Produkte oder Projekte einzubauen, auch nicht in
+     veränderter Form;
+  4. die Software zu dekompilieren, zu disassemblieren oder auf sonstige Weise
+     zurückzuentwickeln (Reverse Engineering);
+  5. die Software zu vervielfältigen, ausgenommen die für die vertragsgemäße
+     Nutzung zwingend erforderlichen Kopien;
+  6. Urheberrechtsvermerke, Lizenzhinweise, Kennzeichnungen oder technische
+     Schutzmaßnahmen zu entfernen, zu verändern oder zu umgehen;
+  7. die Software zu nutzen, um ein konkurrierendes Produkt zu entwickeln.
+
+
+§ 5 Gesetzlich zwingende Rechte
+
+Die Rechte des Lizenznehmers nach §§ 69d Abs. 1 bis 3 und 69e des
+Urheberrechtsgesetzes (UrhG) bleiben unberührt, soweit sie nicht vertraglich
+abbedungen werden können. Dazu gehören insbesondere die Erstellung einer
+Sicherungskopie, das Beobachten, Untersuchen und Testen der Software sowie die
+Dekompilierung zur Herstellung der Interoperabilität unter den gesetzlichen
+Voraussetzungen. Eine Fehlerberichtigung nimmt der Lizenzgeber im Rahmen seiner
+Gewährleistung selbst vor; der Lizenznehmer darf sie nur vornehmen, wenn der
+Lizenzgeber hierzu nicht bereit oder nicht in der Lage ist.
+
+
+§ 6 Testversion
+
+(1) Der Lizenzgeber kann eine Testversion der Software bereitstellen. Für die
+Testversion gilt diese Lizenz mit den Maßgaben dieses Paragraphen.
+
+(2) Die Testversion darf ausschließlich zur Prüfung der Software und nicht
+produktiv oder kommerziell genutzt werden. Sie wird unentgeltlich überlassen.
+
+(3) Das Nutzungsrecht an der Testversion endet automatisch 30 Tage nach ihrer
+erstmaligen Bereitstellung („Testzeitraum“), ohne dass es einer Kündigung
+bedarf. Erwirbt der Lizenznehmer innerhalb des Testzeitraums eine
+kostenpflichtige Lizenz, gelten ab Erwerb die Regeln für die Vollversion.
+
+(4) Erwirbt der Lizenznehmer keine kostenpflichtige Lizenz, muss er die
+Testversion spätestens 3 Tage nach Ende des Testzeitraums vollständig und
+unwiederbringlich von allen Geräten, Servern, virtuellen Maschinen, Containern,
+Speichermedien, Cloud-Speichern und Sicherungskopien löschen. Das umfasst alle
+Kopien, Installationen, Teile, Auszüge und daraus erstellten Dateien, mit
+Ausnahme der eigenen Arbeitsergebnisse des Lizenznehmers.
+
+(5) Auf Verlangen des Lizenzgebers bestätigt der Lizenznehmer die vollständige
+Löschung innerhalb von 7 Tagen schriftlich oder in Textform.
+
+
+§ 7 Rechtmäßige Nutzung
+
+(1) Die Software enthält Werkzeuge für Sicherheitsprüfungen. Der Lizenznehmer
+darf sie nur gegenüber Systemen, Netzwerken, Anwendungen und Daten einsetzen,
+für die er Eigentümer ist oder eine ausdrückliche, nachweisbare Erlaubnis des
+Berechtigten hat.
+
+(2) Der Lizenznehmer ist allein dafür verantwortlich, dass seine Nutzung mit
+geltendem Recht vereinbar ist, insbesondere mit den §§ 202a bis 202d und 303a,
+303b StGB sowie dem Datenschutzrecht. Er stellt den Lizenzgeber von Ansprüchen
+Dritter frei, die auf einer rechtswidrigen Nutzung durch den Lizenznehmer
+beruhen.
+
+
+§ 8 Bestandteile Dritter
+
+Die Software kann Bestandteile enthalten, die Dritte unter eigenen Lizenzen
+bereitgestellt haben. Für diese Bestandteile gelten vorrangig die Bedingungen
+der jeweiligen Lizenz, die in der Datei THIRD_PARTY_NOTICES aufgeführt sind.
+Diese Lizenz schränkt die Rechte aus solchen Lizenzen nicht ein.
+
+
+§ 9 Gewährleistung und Haftung
+
+(1) Für die Testversion ist die Haftung auf Vorsatz, grobe Fahrlässigkeit und
+arglistig verschwiegene Mängel beschränkt.
+
+(2) Im Übrigen haftet der Lizenzgeber unbeschränkt bei Vorsatz und grober
+Fahrlässigkeit, bei Verletzung von Leben, Körper oder Gesundheit, nach dem
+Produkthaftungsgesetz und im Rahmen einer übernommenen Garantie.
+
+(3) Bei leicht fahrlässiger Verletzung einer wesentlichen Vertragspflicht
+(einer Pflicht, deren Erfüllung die ordnungsgemäße Durchführung des Vertrags
+erst ermöglicht und auf deren Einhaltung der Lizenznehmer regelmäßig vertrauen
+darf) ist die Haftung auf den vertragstypischen, vorhersehbaren Schaden
+begrenzt. Im Übrigen ist die Haftung für leichte Fahrlässigkeit ausgeschlossen.
+
+(4) Der Lizenzgeber haftet nicht für Schäden, die durch eine Nutzung entgegen
+§ 7 entstehen. Der Lizenznehmer ist für eine regelmäßige Datensicherung selbst
+verantwortlich.
+
+
+§ 10 Laufzeit und Beendigung
+
+(1) Die Laufzeit richtet sich nach dem jeweiligen Lizenzvertrag.
+
+(2) Verstößt der Lizenznehmer gegen § 4 oder § 7, kann der Lizenzgeber den
+Lizenzvertrag fristlos kündigen. Das Recht zur außerordentlichen Kündigung aus
+anderen wichtigen Gründen bleibt unberührt.
+
+(3) Mit Ende des Nutzungsrechts, gleich aus welchem Grund, muss der
+Lizenznehmer die Software innerhalb von 3 Tagen nach den Vorgaben von § 6
+Abs. 4 und 5 vollständig löschen.
+
+
+§ 11 Vertragsstrafe und weitere Ansprüche
+
+(1) Für jeden schuldhaften Verstoß gegen § 4 Nr. 1, 3 oder 4 oder gegen § 6
+Abs. 4 zahlt der Lizenznehmer eine Vertragsstrafe, deren Höhe der Lizenzgeber
+nach billigem Ermessen festsetzt und die im Streitfall vom zuständigen Gericht
+überprüft werden kann.
+
+(2) Weitergehende Ansprüche, insbesondere auf Unterlassung, Auskunft,
+Beseitigung und Schadensersatz, bleiben unberührt. Eine gezahlte Vertragsstrafe
+wird auf einen Schadensersatzanspruch angerechnet.
+
+
+§ 12 Prüfrecht
+
+Der Lizenzgeber darf die Einhaltung dieser Lizenz nach vorheriger Ankündigung
+mit einer Frist von mindestens 14 Tagen, höchstens einmal pro Kalenderjahr und
+während der üblichen Geschäftszeiten prüfen oder durch einen zur
+Verschwiegenheit verpflichteten Dritten prüfen lassen. Bei begründetem
+Verdacht auf einen Verstoß ist eine Prüfung auch außerhalb dieses Rhythmus
+zulässig.
+
+
+§ 13 Schlussbestimmungen
+
+(1) Es gilt das Recht der Bundesrepublik Deutschland unter Ausschluss des
+UN-Kaufrechts (CISG).
+
+(2) Änderungen und Ergänzungen bedürfen der Textform.
+
+(3) Ist eine Bestimmung dieser Lizenz unwirksam oder undurchführbar, bleiben
+die übrigen Bestimmungen wirksam. An die Stelle der unwirksamen Bestimmung
+tritt die gesetzliche Regelung.
+
+(4) Bei Widersprüchen zwischen dieser Lizenz und einem individuell
+ausgehandelten Lizenzvertrag geht der Lizenzvertrag vor.
